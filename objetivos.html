@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objetivos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500&family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            min-height: 100vh;
+            background-color: #ecd6d8;
+            background-image: url('./img - Copia/image copy 95.png');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 90px 20px 100px;
+            font-family: 'Oswald', sans-serif;
+        }
+        .voltar {
+            position: fixed;
+            top: 25px;
+            left: 25px;
+            padding: 10px 18px;
+            border: 1px solid rgba(102, 39, 64, 0.35);
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.65);
+            color: #662740;
+            font-family: 'Oswald', sans-serif;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-decoration: none;
+            transition: 0.3s;
+            z-index: 10;
+        }
+        .voltar:hover { background: #662740; color: #fff; }
+        .conteudo-objetivos {
+            width: 100%;
+            max-width: 1020px;
+            margin: auto;
+            text-align: center;
+        }
+        .conteudo-objetivos h1 {
+            font-family: 'Oswald', sans-serif;
+            font-size: clamp(38px, 5vw, 64px);
+            font-weight: 500;
+            letter-spacing: 4px;
+            color: #963D5A;
+            margin-bottom: 35px;
+        }
+        .grade-objetivos {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        .card-objetivo {
+            background: rgba(255, 248, 250, 0.85);
+            border: 2px solid rgba(255, 255, 255, 0.95);
+            border-radius: 25px;
+            padding: 35px 26px;
+            box-shadow: 0 12px 30px rgba(110, 55, 70, 0.12);
+            text-align: left;
+        }
+        .card-objetivo h2 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 20px;
+            font-weight: 500;
+            letter-spacing: 2px;
+            color: #963D5A;
+            text-align: center;
+            margin-bottom: 16px;
+        }
+        .card-objetivo p {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 20px;
+            line-height: 1.5;
+            color: #662740;
+        }
+        @media (max-width: 900px) {
+            body { align-items: flex-start; }
+            .grade-objetivos { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; }
+        }
+    </style>
+    <link rel="stylesheet" href="slide-nav.css">
+</head>
+<body>
+    <a href="index.html" class="voltar">← VOLTAR</a>
+    <main class="conteudo-objetivos">
+        <h1>OBJETIVOS</h1>
+        <div class="grade-objetivos">
+            <article class="card-objetivo">
+                <h2>CURTO PRAZO</h2>
+                <p>Concluir com dedicação e excelência a 3ª série do Ensino Médio e o curso técnico de Informática para Internet no SENAI, consolidando os aprendizados desenvolvidos ao longo dessa etapa.</p>
+            </article>
+            <article class="card-objetivo">
+                <h2>MÉDIO PRAZO</h2>
+                <p>Ingressar na faculdade de Fisioterapia, mantendo disciplina nos estudos e buscando experiências práticas que contribuam para a minha formação acadêmica.</p>
+            </article>
+            <article class="card-objetivo">
+                <h2>LONGO PRAZO</h2>
+                <p>Exercer a profissão de fisioterapeuta com excelência, ética e responsabilidade, tornando-me uma profissional realizada e bem-sucedida.</p>
+            </article>
+        </div>
+    </main>
+    <script src="slide-nav.js"></script>
+</body>
+</html>
